@@ -1,0 +1,26 @@
+/* src/App.css */
+.App {
+  text-align: center;
+  font-family: sans-serif;
+  margin-top: 2rem;
+}
+
+button {
+  padding: 10px 20px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.profile {
+  display: inline-block;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: #f5f5f5;
+  margin-top: 20px;
+}
+
+.profile img {
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
